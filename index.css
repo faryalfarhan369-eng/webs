@@ -1,0 +1,253 @@
+body{
+    background-color: #fff2dd;
+    margin: 0;
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.navbar{
+    background-color: #f1bebe;
+    display: flex;
+    justify-content: space-between;
+    padding: 2% 5%;
+    align-items: center;
+
+}
+.logo{
+    color: #0e3a66;
+    font-size: 50px;
+    text-decoration: none;
+    font-family: "Playwrite ID", cursive;
+    font-weight: bolder;
+}
+.logo:hover{
+    color: #0e3a66;
+}
+.links li{
+    display: inline-block;
+    margin-left: 15px;
+    font-size: 20px;
+}
+span{
+    color: wheat ;
+
+}
+span:hover{
+    color: #0e3a66;
+}
+.links a{
+    font-size: 20px;
+    color: #0e3a66;
+    text-decoration: none;
+    margin-left: 10px;
+    
+}
+.links a:hover{
+    color: bisque;
+}
+.icons{
+    color: #0e3a66;
+    font-size: 40px;
+    position: absolute;
+    right: 5%;
+    display: none;
+
+}
+#check{
+    display: none;
+}
+@media (max-width:700px) {
+    .links{
+        background-color: #f1bebe;
+        width: 100%;
+        position: absolute;
+        left: 0;
+        top: 14%;
+        height: 0;
+        text-align: center;
+        overflow: hidden;
+        transition: .5s ease-in-out;
+
+ }
+    .links a{
+        display: block;
+        margin: 40px auto;
+        transition: .5s ease-in-out;
+      
+
+    }
+    .links a:hover{
+        color: bisque;
+        background-color: #0e3a66;
+        padding: 2%;
+    }
+    .icons{
+        display: block;
+
+    }
+    .icons #close{
+        display: none;
+    }
+    #check:checked~.links{
+        height: 300px;
+    }
+    #check:checked~.icons #open{
+        display: none;
+    }
+    #check:checked~.icons #close{
+        display: block;
+    }
+}
+
+
+/******* home*******/
+
+#home{
+    margin-top: 50px;
+    padding: 2% 5%;
+}
+
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: centre;
+    
+}
+.img-content{
+    padding: 2%;
+    text-align: left;
+}
+.img-content h1{
+    color: #0e3a66;
+    font-size: 60px;
+    margin-top: 80px;
+
+}
+.img-content p{
+    color: rgb(255, 70, 98);
+    font-size: 25px;
+    margin-top: 10px;
+    height: auto;
+    
+}
+.img-content .btn{
+    background-color:#f3b4b4;
+    color: #0e3a66;
+    padding: 2% 5%;
+    border-radius: 10px;
+    border-color: #0e3a66;
+    margin-top: 20px;
+    font-size: 15px;
+    transition: .5s ease-in-out;
+}
+.img-content .btn:hover{
+    color: #0e3a66;
+    background-color: bisque;   
+}
+@media (max-width:1100px) {
+    .image{
+        text-align: center;
+    }
+    .container{
+        display: grid;
+        grid-template-columns: 1fr;
+    }
+   .img-content{
+    text-align: center;
+    width: 100%;
+    padding: 0 10px;
+    box-sizing: border-box;
+    display: block;
+
+}
+     .img-content h1{
+    text-align: center;
+    width: 100%;
+    font-size: 40px;
+}
+     .img-content p{
+        text-align: center;
+        width: 80%;
+        padding: 10px;
+        align-items: center;
+        margin: 0 auto;
+     }
+     .img-content .btn{
+        display: block;
+        margin: 0 auto;
+
+     }
+}
+@media (max-width:1100px) {
+    .image{
+        text-align: center;
+    }
+    .container{
+        display: grid;
+        grid-template-columns: 1fr;
+    }
+   .img-content{
+    text-align: center;
+    width: 100%;
+    padding: 0 10px;
+    box-sizing: border-box;
+    display: block;
+
+}
+     .img-content h1{
+    text-align: center;
+    width: 100%;
+    font-size: 40px;
+}
+     .img-content p{
+        text-align: center;
+        width: 80%;
+        padding: 10px;
+        align-items: center;
+        margin: 0 auto;
+     }
+     .img-content .btn{
+        display: block;
+        margin: 0 auto;
+
+     }
+}
+@media (max-width: 480px) {
+    .image{
+        text-align: center;
+    }
+    .container{
+        display: grid;
+        grid-template-columns: 1fr;
+    }
+   .img-content{
+    text-align: center;
+    width: 100%;
+    padding: 0 10px;
+    box-sizing: border-box;
+    display: block;
+
+}
+     .img-content h1{
+    text-align: center;
+    width: 100%;
+    font-size: 25px;
+}
+     .img-content p{
+        text-align: center;
+        width: 80%;
+        padding: 10px;
+        align-items: center;
+        margin: 0 auto;
+        font-size: 20px;
+     }
+     .img-content .btn{
+        display: block;
+        margin: 0 auto;
+
+     }
+}
+
+
